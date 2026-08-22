@@ -1,4 +1,5 @@
 # ヒントをもらってACしたコード
+# 左と右からの累積和を計算して指定区間を除外した残りの部分の最大値から求める
 n = int(input())
 a = list(map(int,input().split()))
 d = int(input())

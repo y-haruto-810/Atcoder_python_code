@@ -23,3 +23,15 @@ for i in range(n): # 累積和を作る（aの中身をどんどん足してい�
 for j in range(q):
     l, r = map(int, input().split()) # ダミーの0を入れたのでインデックスが問題文(1スタート)と一致する
     print(ruiseki[r] - ruiseki[l-1])
+
+# 便利なツールを使ったコード
+import itertools
+n, q = map(int, input().split())
+a = list(map(int, input().split()))
+# itertools.accumulate(a) で [a[0], a[0]+a[1], a[0]+a[1]+a[2], ...] が作れる
+# 先頭に [0] をくっつけることで、あなたの sum_a と全く同じものが完成する
+sum_a = [0] + list(itertools.accumulate(a))
+for _ in range(q):
+    l, r = map(int, input().split())
+    print(sum_a[r] - sum_a[l-1])
+    
