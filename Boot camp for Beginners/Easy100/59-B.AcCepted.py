@@ -1,3 +1,4 @@
+# ACしたコード
 s = input()
 if s[0] != "A" or s[1].isupper() or s[-1].isupper():
     print("WA")
